@@ -25,6 +25,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("swaync")
     hl.exec_cmd("~/.config/hypr/bin/power_notify.sh")
     hl.exec_cmd("Telegram")
+    hl.exec_cmd("playerctld daemon")
 end)
 
 local theme = require("~/.cache/matugen/hyprland-colors.lua")
